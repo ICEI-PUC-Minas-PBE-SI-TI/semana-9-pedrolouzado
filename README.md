@@ -4,13 +4,19 @@ Nesta atividade, será desenvolvido um programa para praticar o uso de funções
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
+- Nome: Pedro Marcos Mesquita Louzado
+- Matrícula: 1529376
 
 ## Prints do trabalho
 
-<<  COLOQUE A IMAGEM - TELA DE CARDS DE PRODUTOS - AQUI >>
+## Cards Renderizados
 
-<<  COLOQUE A IMAGEM - TELA DE DETALHE DO PRODUTO - AQUI >>
+![Cards](public/prints/Card.PNG)
 
-<<  COLOQUE A IMAGEM - TELA DO CONSOLE - AQUI >>
+## Área de detalhes
+
+![Detalhes](public/prints/Detalhes.PNG)
+
+## Console do navegador
+
+![Console](public/prints/Console.PNG)
